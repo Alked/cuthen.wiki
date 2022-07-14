@@ -33,8 +33,8 @@ where
   - `bug`: when fixing a bug of a **merged** feature.
   - `other`: when doing something that doesn't fit into a feature or a bug.
 - `<category>` must be one of the followings:
-  - `server`: when developing a back-end feature.
-  - `client`: when developing a front-end feature.
+  - `core`: when developing a core feature.
+  - `ui`: when developing a ui feature.
   - `other`: when doing something that doesn't fit into the above categorising.
 - `<issue No.>` must be the tracking number of an existent GitHub issue.
 - `<short title>` must be a short descriptive name of the feature/feature that has the bug. Words are connected with hyphens.
@@ -47,15 +47,13 @@ where
 |
 +- 🛠️ dev
 |
-+- feat/server/25/sold-out-soon-api
++- feat/core/25/code-serialisation
 |
-+- feat/server/7/sign-in-api
++- feat/core/32/code-deserialisation
 |
-+- feat/client/12/main-home
++- feat/ui/38/calendar
 |
-+- feat/client/38/checkout
-|
-+- bug/api/122/main-home
++- bug/ui/102/participant-boxes-not-aligned
 ...
 ```
 ***NOTE:*** it's unnecessary to create a `bug` branch **unless the broken feature has been merged** into `dev` - fix the bug in the feature branch if possible.

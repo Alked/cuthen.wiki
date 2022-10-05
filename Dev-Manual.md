@@ -82,6 +82,7 @@ where
 |     `docs` | inserted documentations, e.g. adding comments or README      |
 |   `revert` | reverted to a previous commit                                |
 |    `merge` | merged a remote branch to local                              |
+|    `build` | built a new distribution                                     |
 
 - `<author>` is your name
 - `<issue No.>` is the tracking number of an existent GitHub issue (same as the branch that gets this commit). Must start with a hashtag `#`
